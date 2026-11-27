@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #1d2b1f;
+  color: #f5f0e6;
+  font-family: sans-serif;
+}
+.wrap { max-width: 1320px; margin: 0 auto; padding: 16px; text-align: center; }
+h1 { margin: 8px 0 4px; font-size: 34px; letter-spacing: 1px; }
+.sub { margin: 0 0 12px; color: #cfe3c0; }
+canvas {
+  display: block;
+  margin: 0 auto;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  border: 4px solid #3e6b34;
+  border-radius: 12px;
+  background: #7ec8f7;
+}
+.hint { margin-top: 10px; color: #a9c39a; font-size: 14px; }
