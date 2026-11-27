@@ -1,8 +1,8 @@
 # Turkey Run — Make the best turkey escape game
 
 [![make.fun bounty](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/c/turkey-run-game-01)
-[![rank](https://make.fun/badge/turkey-run-game-01/zeetasw8-sketch/turkey-run-game-01/rank.svg)](https://make.fun/c/turkey-run-game-01)
-[![reward](https://make.fun/badge/turkey-run-game-01/zeetasw8-sketch/turkey-run-game-01/reward.svg)](https://make.fun/c/turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/zeetasw8-sketch/turkey-run-game-01-v2/rank.svg)](https://make.fun/c/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/zeetasw8-sketch/turkey-run-game-01-v2/reward.svg)](https://make.fun/c/turkey-run-game-01)
 
 A turkey escapes the farmer across a farmyard before Thanksgiving dinner.
 You are the turkey: run left-to-right through a scrolling farmyard, dodge
